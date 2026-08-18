@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopHub - Eng Yaxshi Online Magazin</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* INDEX SAHIFASI UCHUN QOSHIMCHA CSS */
+        .navbar {
+            background: white;
+            border-bottom: 2px solid var(--border);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .navbar .logo {
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .navbar a {
+            color: var(--dark);
+            text-decoration: none;
+            margin-left: 30px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .navbar a:hover {
+            color: var(--primary);
+        }
+
+        .navbar-buttons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .hero-section {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 120px 20px;
+            text-align: center;
+        }
+
+        .hero-section h1 {
+            font-size: 56px;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .hero-section p {
+            font-size: 20px;
+            margin-bottom: 40px;
+            opacity: 0.95;
+        }
+
+        .features-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            padding: 80px 20px;
+        }
+
+        .feature-card {
+            text-align: center;
+        }
+
+        .feature-icon {
+            font-size: 60px;
+            margin-bottom: 20px;
+        }
+
+        .feature-card h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+            color: var(--dark);
+        }
+
+        .feature-card p {
+            color: var(--gray);
+            line-height: 1.8;
+        }
+
+        .categories-section {
+            background: var(--light);
+            padding: 80px 20px;
+        }
+
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .category-box {
+            background: white;
+            padding: 40px 20px;
+            border-radius: 12px;
+            text-align: center;
+            transition: all 0.3s;
+            cursor: pointer;
+            border: 2px solid transparent;
+        }
+
+        .category-box:hover {
+            border-color: var(--primary);
+            transform: translateY(-8px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .category-box-icon {
+            font-size: 64px;
+            margin-bottom: 15px;
+        }
+
+        .category-box h4 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .cta-section {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .cta-section h2 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .cta-section p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            .hero-section h1 {
+                font-size: 32px;
+            }
+
+            .navbar a {
+                display: none;
+            }
+
+            .hero-section p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="container">
+        <a href="index.html" class="logo">🛍️ ShopHub</a>
+        <div>
+            <a href="#features">Afzalliklari</a>
+            <a href="#categories">Kategoriyalar</a>
+            <a href="#contact">Kontakt</a>
+        </div>
+        <div class="navbar-buttons">
+            <a href="login.html" class="btn">Kirish</a>
+            <a href="register.html" class="btn btn-secondary">Ro'yxatdan O'tish</a>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero-section">
+    <div class="container">
+        <h1>🎉 ShopHub-ga Hush Kelibsiz!</h1>
+        <p>Eng yaxshi mahsulotlarni eng sifatli narxlarda toping</p>
+        <a href="login.html" class="btn">Hozir Boshlang →</a>
+    </div>
+</section>
+
+<!-- FEATURES SECTION -->
+<section class="features-section" id="features">
+    <div class="container" style="grid-column: 1/-1;">
+        <h2 style="text-align:center; font-size:36px; margin-bottom:50px;">Nega ShopHub?</h2>
+    </div>
+
+    <div class="feature-card">
+        <div class="feature-icon">🚀</div>
+        <h3>Tezkor Yetkazib Berish</h3>
+        <p>Tashkentning har qaysi joyiga 24 soat ichida yetkazib beramiz</p>
+    </div>
+
+    <div class="feature-card">
+        <div class="feature-icon">💰</div>
+        <h3>Sifatli Narxlar</h3>
+        <p>Bozordagi eng arzon narxlarda mahsulotlar</p>
+    </div>
+
+    <div class="feature-card">
+        <div class="feature-icon">🔒</div>
+        <h3>Xavfsiz To'lovlar</h3>
+        <p>100% xavfsiz va shifrlangan onlayn to'lovlar</p>
+    </div>
+
+    <div class="feature-card">
+        <div class="feature-icon">↩️</div>
+        <h3>Qaytarish Kafolati</h3>
+        <p>30 kunlik qaytarish siyosati, hech qanday savol yo'q</p>
+    </div>
+
+    <div class="feature-card">
+        <div class="feature-icon">💬</div>
+        <h3>24/7 Qo'llab-Quvvatlash</h3>
+        <p>Istalgan vaqtda sizga yordamga tayyor jamoamiz</p>
+    </div>
+
+    <div class="feature-card">
+        <div class="feature-icon">⭐</div>
+        <h3>Sifatli Mahsulotlar</h3>
+        <p>Faqat shertlangan va sifatli mahsulotlar</p>
+    </div>
+</section>
+
+<!-- CATEGORIES SECTION -->
+<section class="categories-section" id="categories">
+    <div class="container">
+        <h2 style="text-align:center; font-size:36px; margin-bottom:50px;">Populyar Kategoriyalar</h2>
+        
+        <div class="categories-grid">
+            <div class="category-box" onclick="goToShop()">
+                <div class="category-box-icon">👕</div>
+                <h4>Kiyimlar</h4>
+                <p>Erkaklar, ayollar va bolalar kiyimlari</p>
+            </div>
+
+            <div class="category-box" onclick="goToShop()">
+                <div class="category-box-icon">👟</div>
+                <h4>Oyoq Kiyimlari</h4>
+                <p>Qulay va stilish oyoq kiyimlari</p>
+            </div>
+
+            <div class="category-box" onclick="goToShop()">
+                <div class="category-box-icon">📱</div>
+                <h4>Elektronika</h4>
+                <p>Eng yangi smartfonlar va gadjetlar</p>
+            </div>
+
+            <div class="category-box" onclick="goToShop()">
+                <div class="category-box-icon">💎</div>
+                <h4>Aksessuarlar</h4>
+                <p>Zamonaviy va chiroyli aksessuarlar</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA SECTION -->
+<section

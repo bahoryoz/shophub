@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopHub - Online Magazin</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard-style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="container">
+        <a href="dashboard.html" class="logo">🛍️ ShopHub</a>
+        
+        <div class="search-box">
+            <input type="text" id="search-input" placeholder="Qidirish..." onkeypress="if(event.key==='Enter') searchProducts()">
+            <button onclick="searchProducts()">🔍</button>
+        </div>
+
+        <div class="header-right">
+            <button class="cart-btn" onclick="openCart()">
+                🛒
+                <span class="cart-count" id="cart-count">0</span>
+            </button>
+            <button class="btn btn-secondary" onclick="logout()">Chiqish</button>
+        </div>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="container">
+        <h1>🎉 Hush kelibsiz ShopHub-ga!</h1>
+        <p>Eng yaxshi mahsulotlarni eng sfatli narxlarda toping</p>
+    </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products-section">
+    <div class="container">
+        <h2 class="section-title">Mashhur Mahsulotlar</h2>
+        <div class="products-grid" id="products-grid">
+            <!-- Mahsulotlar bu yerga yoqiladi -->
+        </div>
+    </div>
+</section>
+
+<!-- CART MODAL -->
+<div class="modal" id="cart-modal">
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h2>Savat</h2>
+            <button class="close-btn" onclick="closeCart()">✕</button>
+        </div>
+        
+        <div class="cart-items" id="cart-items">
+            <!-- Savat mahsulotlari -->
+        </div>
+
+        <div class="cart-footer" id="cart-footer" style="display:none;">
+            <div class="cart-total">
+                <span>Jami:</span>
+                <span id="cart-total">0 so'm</span>
+            </div>
+            <button class="checkout-btn" onclick="checkout()">Sotib Ol</button>
+        </div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2024 ShopHub. Barcha huquqlar himoyalangan. 💚</p>
+</footer>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>
